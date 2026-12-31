@@ -1,32 +1,16 @@
-# Fantasy Asymmetric RTS — Playable Demo
+# Fantasy RTS — Playable Demo (`v0.5.2-demo`)
 
-Self-contained playable demo builds (Elves vs. Goblins Vertical Slice). No Godot or .NET installation is required.
+Standalone, login-free playable demo releases of our asymmetric 2-layer 3D Fantasy RTS (**Elves [Surface] vs. Goblins [Underground]**), built with Godot 4.8 (.NET / C#).
 
-## Download Latest Demo (`v0.5.1-demo`)
+> **Download the latest build from the [Releases](https://github.com/Kordelain/Rpg-demo/releases) page** — no GitHub login or runtime installation required!
 
-Go to the **[Releases Page](https://github.com/Kordelain/Rpg-demo/releases/tag/v0.5.1-demo)** and download the archive for your OS:
+## How to Run
+- **Windows (`FantasyRtsDemo-v0.5.2-windows-x86_64.zip`):** Extract all files to a folder and double-click `FantasyRtsDemo.exe`.
+- **Linux (`FantasyRtsDemo-v0.5.2-linux-x86_64.zip`):** Extract all files and run `./FantasyRtsDemo.x86_64`.
 
-- **Windows (`x86_64`):** [`FantasyRtsDemo-v0.5.1-windows-x86_64.zip`](https://github.com/Kordelain/Rpg-demo/releases/download/v0.5.1-demo/FantasyRtsDemo-v0.5.1-windows-x86_64.zip)
-  - Unzip the entire archive (keep `FantasyRtsDemo.exe` and `data_GodotClient_windows_x86_64/` in the same folder) and double-click `FantasyRtsDemo.exe`.
-  - If Windows SmartScreen warns about an unsigned executable, click **More info → Run anyway**.
-- **Linux (`x86_64`):** [`FantasyRtsDemo-v0.5.1-linux-x86_64.zip`](https://github.com/Kordelain/Rpg-demo/releases/download/v0.5.1-demo/FantasyRtsDemo-v0.5.1-linux-x86_64.zip)
-  - Unzip the entire archive (keep `FantasyRtsDemo.x86_64` and `data_GodotClient_linuxbsd_x86_64/` in the same folder), then run:
-    ```bash
-    chmod +x FantasyRtsDemo.x86_64
-    ./FantasyRtsDemo.x86_64
-    ```
-
-## Controls
-
-| Input | Action |
-| :--- | :--- |
-| `WASD` / Arrows / Mouse Edge | Pan camera |
-| `Space` | Center on selected unit(s) / Hold to follow across Surface & Underground |
-| Mouse Wheel | Smooth 3D cutaway zoom (`Surface ↔ Underground`) |
-| `Tab` / Click Cave Arch / Minimap LMB | Instant `Surface ↔ Underground` switch or jump |
-| Minimap Right-Click (`Surface` or `Underground`) | Move selected unit(s) or set Rally Point for selected Manor / Breeding Pit |
-| Left-Click / Drag | Select unit(s), owned building, scouted resource node, or visible enemy |
-| Right-Click | Context command (move, gather, build, remote equip, attack/capture, breed, rally) |
-| `Esc` | Cancel placement / Open Launch Menu (`Resume` & `Quit Game`) |
-| `F11` / `Alt+Enter` | Toggle Fullscreen / Windowed |
-| `F1` / `F2` | Switch between Elves & Goblins *(Sandbox mode only)* |
+## Highlights (`v0.5.2-demo`)
+- **Two-Layer World:** Surface (Elves) and Underground (Goblins) connected by cave tunnels (`Tab`, click tunnel, or right-click tunnel with units to send them through), with dual 2-layer Fog of War and persisted enemy building memory.
+- **Dynastic Breeding & Genetics (`[B]`):** Dedicated Breeding Management Menu with 4-stat genetic bars (`ATH / INT / VIT / FRT`), trait/defect tags, physical in-building conception with fertility rolls and cooldown/pregnancy bars, Goblin non-monogamous multi-partner pairing, and 3-generation Variant Lineages (`Wood Elf`, `Dark Elf`, `Nereid` / `Hobgoblin`, `Grindylow`, `Imp`).
+- **1-HP Stun Capture & Corpse Economy:** Captive Elf females can be rescued (capturing all females no longer ends the bloodline); lethal attacks while chased by a Goblin Scavenger stun females at 1 HP for 3s; Scavengers carry captives to Breeding Pits (killing the Scavenger frees her) where you can breed or execute them into corpses for the Butchery.
+- **AoM: Retold Controls & Combat:** Control groups (`Ctrl+1–9`), Double-click matching select, `Shift+RMB` command queuing, `Shift+LMB` multi-place buildings, Attack-Move (`A`), Stop (`S`), Hold (`H`), Stances, Building Hotkeys (`Q..I`, `Z..N`) + `Ctrl+Hotkey` select-all, Middle-Mouse drag pan, `Ctrl+Scroll` camera rotation (`Backspace` reset), Walls & convertible friendly-passable Gates, Town Bell, Town Center garrison arrows, 3D health bars, and under-attack minimap raid pings.
+- **Modes:** Skirmish vs. AI (Elves or Goblins), Sandbox (control both factions with `F1`/`F2`), and LAN/Direct-IP Multiplayer (`Host` / `Join`).
